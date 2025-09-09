@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Témoignages - NumCenterSolution</title>
+
+  <style>
+
+    body {
+
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+      margin: 0;
+
+      padding: 0;
+
+      background-color: #fff;
+
+    }
+
+
+
+    .testimonials-section {
+
+      padding: 60px 20px;
+
+      background-color: #f9f9f9;
+
+      text-align: center;
+
+    }
+
+
+
+    .testimonials-section h2 {
+
+      font-size: 32px;
+
+      margin-bottom: 40px;
+
+      color: #222;
+
+    }
+
+
+
+    .testimonials-carousel {
+
+      display: flex;
+
+      justify-content: center;
+
+      overflow: hidden;
+
+      max-width: 1200px;
+
+      margin: auto;
+
+    }
+
+
+
+    .testimonial-item {
+
+      background-color: white;
+
+      border-radius: 8px;
+
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+      padding: 30px;
+
+      margin: 0 15px;
+
+      width: 300px;
+
+      opacity: 0;
+
+      transform: translateX(100%);
+
+      animation: slideIn 1s forwards;
+
+    }
+
+
+
+    .testimonial-item.active {
+
+      opacity: 1;
+
+      transform: translateX(0);
+
+      animation: fadeIn 1s ease-in;
+
+    }
+
+
+
+    .testimonial-item img {
+
+      width: 60px;
+
+      height: 60px;
+
+      border-radius: 50%;
+
+      margin-bottom: 15px;
+
+    }
+
+
+
+    .testimonial-item h3 {
+
+      font-size: 20px;
+
+      margin-bottom: 10px;
+
+      color: #333;
+
+    }
+
+
+
+    .testimonial-item p {
+
+      font-size: 16px;
+
+      color: #777;
+
+      line-height: 1.6;
+
+    }
+
+
+
+    .testimonial-item .client-name {
+
+      font-weight: bold;
+
+      color: #555;
+
+    }
+
+
+
+    /* Animation for Sliding Effect */
+
+    @keyframes slideIn {
+
+      from {
+
+        transform: translateX(100%);
+
+        opacity: 0;
+
+      }
+
+      to {
+
+        transform: translateX(0);
+
+        opacity: 1;
+
+      }
+
+    }
+
+
+
+    @keyframes fadeIn {
+
+      from {
+
+        opacity: 0;
+
+      }
+
+      to {
+
+        opacity: 1;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+
+
+  <section class="testimonials-section">
+
+    <h2>Ce que disent nos clients</h2>
+
+
+
+    <div class="testimonials-carousel">
+
+      <!-- Testimonial 1 -->
+
+      <div class="testimonial-item active">
+
+        <img src="https://via.placeholder.com/60" alt="Client 1">
+
+        <h3>Jean-Marc Kouadio</h3>
+
+        <p>"NumCenterSolution a su répondre à toutes nos attentes. Leur service de maintenance est rapide et efficace. Nous recommandons vivement."</p>
+
+        <p class="client-name">Directeur Technique, XYZ Corp</p>
+
+      </div>
+
+
+
+      <!-- Testimonial 2 -->
+
+      <div class="testimonial-item">
+
+        <img src="https://via.placeholder.com/60" alt="Client 2">
+
+        <h3>Aminata Diomandé</h3>
+
+        <p>"Nous avons fait appel à NumCenterSolution pour la gestion de notre réseau. Ils sont très professionnels et ont su optimiser nos systèmes."</p>
+
+        <p class="client-name">Responsable IT, ABC Inc.</p>
+
+      </div>
+
+
+
+      <!-- Testimonial 3 -->
+
+      <div class="testimonial-item">
+
+        <img src="https://via.placeholder.com/60" alt="Client 3">
+
+        <h3>Mohamed Traoré</h3>
+
+        <p>"L’équipe de NumCenterSolution est vraiment top. Ils ont installé notre infrastructure réseau et ont assuré une formation complète."</p>
+
+        <p class="client-name">Chef de Projet, TechPro</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <script>
+
+    let index = 0;
+
+    const testimonials = document.querySelectorAll('.testimonial-item');
+
+
+
+    function showNextTestimonial() {
+
+      testimonials.forEach((testimonial, i) => {
+
+        testimonial.classList.remove('active');
+
+        if (i === index) {
+
+          testimonial.classList.add('active');
+
+        }
+
+      });
+
+
+
+      index = (index + 1) % testimonials.length;
+
+    }
+
+
+
+    setInterval(showNextTestimonial, 5000);  // Change testimonial every 5 seconds
+
+  </script>
+
+
+
+</body>
+
+</html>

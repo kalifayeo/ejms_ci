@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Henri Joel - L'Australien Noir</title>
+
+  <style>
+
+    body {
+
+      font-family: 'Arial', sans-serif;
+
+      margin: 0;
+
+      padding: 0;
+
+      background-color: #f0f0f0;
+
+      color: #333;
+
+    }
+
+
+
+    header {
+
+      text-align: center;
+
+      background-color: #222;
+
+      color: white;
+
+      padding: 20px;
+
+    }
+
+
+
+    h1 {
+
+      margin: 0;
+
+      font-size: 36px;
+
+    }
+
+
+
+    .game-section {
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+      padding: 50px 20px;
+
+      background-color: #fff;
+
+      margin: 20px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+    }
+
+
+
+    .game-section h2 {
+
+      margin-bottom: 20px;
+
+      color: #222;
+
+    }
+
+
+
+    .game-btn {
+
+      background-color: #1e88e5;
+
+      color: white;
+
+      border: none;
+
+      padding: 15px 30px;
+
+      font-size: 18px;
+
+      cursor: pointer;
+
+      border-radius: 5px;
+
+      margin-top: 20px;
+
+    }
+
+
+
+    .game-btn:hover {
+
+      background-color: #1565c0;
+
+    }
+
+
+
+    .portrait-section {
+
+      background-color: #fff;
+
+      padding: 50px 20px;
+
+      text-align: center;
+
+      margin: 20px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+    }
+
+
+
+    .portrait-section h2 {
+
+      color: #333;
+
+      margin-bottom: 20px;
+
+    }
+
+
+
+    .portrait-card {
+
+      background-color: #222;
+
+      color: white;
+
+      padding: 20px;
+
+      border-radius: 10px;
+
+      margin: 20px;
+
+      display: inline-block;
+
+    }
+
+
+
+    .portrait-card p {
+
+      font-size: 18px;
+
+    }
+
+
+
+    .portrait-card .special {
+
+      font-weight: bold;
+
+      color: #ffca28;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Henri Joel - L'Australien Noir</h1>
+
+  </header>
+
+
+
+  <!-- Game Section -->
+
+  <div class="game-section">
+
+    <h2>Le Défi de l'Australien Noir</h2>
+
+    <button class="game-btn" onclick="startGame()">Lance le défi</button>
+
+    <p id="game-result"></p>
+
+  </div>
+
+
+
+  <!-- Portrait Section -->
+
+  <div class="portrait-section">
+
+    <h2>Création de ton Portrait</h2>
+
+    <div class="portrait-card">
+
+      <h3>Nom d'Alias : L'Australien Noir</h3>
+
+      <p>Ce personnage mythique est connu pour son audace et son sens de l'humour. Son style unique ne laisse personne indifférent.</p>
+
+      <p>Caractéristiques : <span class="special">Héros, Charismatique, Éclatant</span></p>
+
+      <p>Style : <span class="special">L'Australien Noir est un pionnier, un leader</span></p>
+
+    </div>
+
+    <button class="game-btn" onclick="displayPortrait()">Voir ton portrait complet</button>
+
+    <p id="portrait-message"></p>
+
+  </div>
+
+
+
+  <script>
+
+    // Game Section Logic
+
+    function startGame() {
+
+      const result = Math.random();
+
+      let message = "";
+
+
+
+      if (result < 0.33) {
+
+        message = "L'Australien Noir a réussi à surmonter le défi avec brio ! 🏆";
+
+      } else if (result < 0.66) {
+
+        message = "Le défi est relevé, mais il reste encore du chemin à parcourir ! 🚶‍♂️";
+
+      } else {
+
+        message = "L'Australien Noir a échoué, mais la prochaine fois, il reviendra plus fort ! 💪";
+
+      }
+
+
+
+      document.getElementById("game-result").innerHTML = message;
+
+    }
+
+
+
+    // Portrait Section Logic
+
+    function displayPortrait() {
+
+      const portraitMessage = "L'Australien Noir est un vrai héros dans tous les aspects de sa vie. Charisme, audace, et leadership sont ses super-pouvoirs. Il fait partie des légendes vivantes!";
+
+      document.getElementById("portrait-message").innerHTML = portraitMessage;
+
+    }
+
+  </script>
+
+</body>
+
+</html>
+
+
+

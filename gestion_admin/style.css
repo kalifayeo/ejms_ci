@@ -1,0 +1,183 @@
+Reset et bases */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+    height: 100vh;
+    overflow: hidden; /* Empêche le scroll global */
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 270px;
+    height: 100vh;
+    background: linear-gradient(to bottom, #ff7f00, #4caf50);
+    color: #fff;
+    padding: 25px 20px;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.sidebar nav ul {
+    list-style: none;
+}
+
+.sidebar nav ul li {
+    margin-bottom: 8px;
+}
+
+.sidebar summary {
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: background 0.3s;
+}
+
+.sidebar summary:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar ul ul {
+    margin-top: 10px;
+    padding-left: 15px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.sidebar a:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: translateX(3px);
+}
+
+/* CONTENU PRINCIPAL */
+.main-content {
+    margin-left: 270px; /* espace laissé pour la sidebar fixe */
+    flex: 1;
+    padding: 40px;
+    background-color: #ffffff;
+    overflow-y: auto;
+    height: 100vh;
+    border-left: 4px solid #4caf50;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.05);
+}
+
+.main-content h2 {
+    font-size: 28px;
+    color: #4caf50;
+    margin-bottom: 15px;
+}
+
+.main-content p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 1024px) {
+    .container {
+        display: flex;
+        height: 100vh;
+        overflow: hidden; /* Empêche le scroll global, on le gère dans la partie droite */
+    }
+    
+
+    .sidebar {
+        width: 270px;
+        background: linear-gradient(to bottom, #ff7f00, #4caf50);
+        color: #fff;
+        padding: 25px 20px;
+        box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100vh;
+        overflow-y: auto;
+        z-index: 1000; /* Pour s'assurer qu'elle reste au-dessus si nécessaire */
+    }
+    
+
+    .main-content {
+        margin-left: 270px; /* Décalage équivalent à la largeur de la sidebar */
+        flex: 1;
+        padding: 40px;
+        background-color: #ffffff;
+        overflow-y: auto;
+        height: 100vh;
+        border-left: 4px solid #4caf50;
+        box-shadow: inset 0 0 8px rgba(0,0,0,0.05);
+    }
+    
+
+    body {
+        overflow: auto;
+    }
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Met en colonne : sidebar en haut, contenu en bas */
+        height: auto; /* Laisse le contenu s'étendre en hauteur */
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        box-shadow: none;
+        border-bottom: 4px solid #4caf50;
+        padding: 20px;
+        z-index: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+        height: auto;
+        border-left: none;
+        box-shadow: none;
+    }
+
+    body {
+        overflow: auto; /* Permet le scroll sur petit écran */
+    }
+}

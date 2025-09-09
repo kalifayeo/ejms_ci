@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Section Témoignages - NumCenterSolution</title>
+
+  <style>
+
+    body {
+
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+      margin: 0;
+
+      padding: 0;
+
+      background-color: #f9f9f9;
+
+    }
+
+
+
+    .temoignages {
+
+      background: #f4f4f4;
+
+      padding: 60px 20px;
+
+      text-align: center;
+
+    }
+
+
+
+    .temoignages h2 {
+
+      font-size: 32px;
+
+      margin-bottom: 30px;
+
+      color: #222;
+
+    }
+
+
+
+    .carousel {
+
+      position: relative;
+
+      max-width: 600px;
+
+      margin: auto;
+
+    }
+
+
+
+    .avis {
+
+      display: none;
+
+      background: white;
+
+      padding: 30px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+      animation: fade 1s ease-in-out;
+
+    }
+
+
+
+    .avis.active {
+
+      display: block;
+
+    }
+
+
+
+    .avis p {
+
+      font-style: italic;
+
+      font-size: 18px;
+
+    }
+
+
+
+    .avis h4 {
+
+      margin-top: 15px;
+
+      font-weight: bold;
+
+      color: #555;
+
+    }
+
+
+
+    @keyframes fade {
+
+      from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+
+      }
+
+      to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+
+
+  <section class="temoignages">
+
+    <h2>Ils nous font confiance</h2>
+
+    <div class="carousel">
+
+      <div class="avis active">
+
+        <p>"Service rapide et efficace ! Merci NumCenterSolution."</p>
+
+        <h4>- Jean Kouadio</h4>
+
+      </div>
+
+      <div class="avis">
+
+        <p>"Une équipe professionnelle et à l’écoute. Je recommande !"</p>
+
+        <h4>- Aïssata Diomandé</h4>
+
+      </div>
+
+      <div class="avis">
+
+        <p>"Intervention parfaite sur mon réseau informatique. Bravo !"</p>
+
+        <h4>- Serge Yao</h4>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <script>
+
+    const avisList = document.querySelectorAll('.avis');
+
+    let index = 0;
+
+
+
+    function changerAvis() {
+
+      avisList.forEach((avis, i) => {
+
+        avis.classList.remove('active');
+
+      });
+
+      index = (index + 1) % avisList.length;
+
+      avisList[index].classList.add('active');
+
+    }
+
+
+
+    setInterval(changerAvis, 4000); // change toutes les 4 secondes
+
+  </script>
+
+
+
+</body>
+
+</html>

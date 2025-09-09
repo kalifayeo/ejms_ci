@@ -1,0 +1,859 @@
+:root {
+    --orange: #f7941d;
+    --vert: #079212;
+    --blanc: #ffffff;
+    --gris-clair: #f8f8f8;
+    --texte: #333;
+    --accent: #ffa500;
+    --nav-height: 70px;
+    --ombre-douce: 0 6px 18px rgba(0, 0, 0, 0.05);
+    --arrondi: 12px;
+    --transition: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--blanc);
+    color: var(--texte);
+    line-height: 1.7;
+    scroll-padding-top: var(--nav-height);
+    scroll-behavior: smooth;
+}
+:root {
+    --orange: #f7941d;
+    --vert: #2ecc71;
+    --blanc: #ffffff;
+    --gris-clair: #f8f8f8;
+    --texte: #333;
+    --accent: #ffa500;
+    --nav-height: 70px;
+    --ombre-douce: 0 6px 18px rgba(0, 0, 0, 0.05);
+    --arrondi: 12px;
+    --transition: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--blanc);
+    color: var(--texte);
+    line-height: 1.7;
+    scroll-padding-top: var(--nav-height);
+    scroll-behavior: smooth;
+}
+
+/* Titres généraux */
+h1, h2, h3, h4 {
+    color: var(--orange);
+    text-align: center;
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Espacement entre les sections */
+section {
+    padding: 2rem 2rem;
+    scroll-margin-top: var(--nav-height);
+    animation: fadeIn 0.8s ease both;
+}
+
+/* Animation douce à l'apparition */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Bandeau d'en-tête amélioré */
+.apropos-header {
+    background: linear-gradient(120deg, var(--orange), var(--vert));
+    color: var(--blanc);
+    text-align: center;
+    padding: calc(4rem + var(--nav-height)) 1.5rem 4rem 1.5rem;
+    border-bottom-left-radius: var(--arrondi);
+    border-bottom-right-radius: var(--arrondi);
+    box-shadow: var(--ombre-douce);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Animation lumineuse douce */
+.apropos-header::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.05);
+    transform: rotate(30deg);
+    animation: floatLight 8s linear infinite;
+}
+
+@keyframes floatLight {
+    0% { transform: translateX(-100%) rotate(30deg); }
+    100% { transform: translateX(100%) rotate(30deg); }
+}
+
+/* Image centrée et soignée */
+.apropos-header img {
+    max-width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    border: 4px solid #fff;
+    background-color: #fff;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.apropos-header img:hover {
+    transform: scale(1.05);
+}
+
+/* Titre principal plus visible */
+.apropos-header h1 {
+    font-size: 2.6rem;
+    margin: 1rem 0 0.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* Slogan élégant */
+.apropos-header .slogan {
+    font-style: italic;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-top: 0.3rem;
+    color: #fefefe;
+    opacity: 0.95;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Titres généraux */
+h1, h2, h3, h4 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.3;
+}
+
+/* Titre H2 avec couleur orange + style spécial */
+h2 {
+    color: var(--orange);
+    text-transform: uppercase;
+    font-weight: 800;
+    position: relative;
+}
+
+/* Soulignement uniquement sous les h2 */
+h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--orange);
+    margin: 0.5rem auto 0;
+    border-radius: 2px;
+    animation: underline-grow 0.6s ease;
+}
+
+@keyframes underline-grow {
+    from {
+        width: 0;
+        opacity: 0;
+    }
+    to {
+        width: 60px;
+        opacity: 1;
+    }
+}
+
+
+/* Espacement entre les sections */
+section {
+    padding: 4rem 2rem;
+    scroll-margin-top: var(--nav-height);
+    animation: fadeIn 0.8s ease both;
+}
+
+/* Animation douce à l'apparition */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Bandeau d'en-tête */
+.apropos-header {
+    background: linear-gradient(120deg, var(--orange), var(--vert));
+    color: var(--blanc);
+    text-align: center;
+    padding: 5rem 2rem;
+    border-bottom-left-radius: var(--arrondi);
+    border-bottom-right-radius: var(--arrondi);
+    box-shadow: var(--ombre-douce);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 3rem;
+}
+
+
+.apropos-header::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.03);
+    transform: rotate(30deg);
+    animation: floatLight 6s linear infinite;
+}
+
+@keyframes floatLight {
+    0% { transform: translateX(-100%) rotate(30deg); }
+    100% { transform: translateX(100%) rotate(30deg); }
+}
+
+.apropos-header img {
+    max-width: 160px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border: 4px solid #fff;
+    background-color: #fff;
+    object-fit: cover;
+}
+
+.apropos-header h1 {
+    font-size: 2.2rem;
+    margin-top: 1rem;
+    color: #fff;
+}
+
+.apropos-header .slogan {
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+    color: #fdfdfd;
+    opacity: 0.9;
+}
+
+/* Bloc de présentation générale */
+.presentation p,
+.vision-mission p,
+.mot-fondateur p {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: justify;
+    margin-top: 3rem; /* Ajuste la valeur selon la hauteur souhaitée */
+}
+
+.presentation h2 {
+    margin-top: 4rem; /* Ajuste à ta convenance (ex: 5rem, 6rem, etc.) */
+    text-align: center;
+    font-size: 2rem;
+    color: #222;
+    font-weight: 600;
+    position: relative;
+}
+
+/* Optionnel : un petit soulignement stylé sous le titre */
+.presentation h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--orange);
+    margin: 0.8rem auto 0;
+    border-radius: 2px;
+}
+
+.details {
+    text-align: center;
+    margin-top: 1rem;
+    color: var(--accent);
+}
+
+.vision-mission {
+    max-width: 900px;
+    margin: auto;
+    padding: 4rem 2rem;
+    background-color: var(--gris-clair);
+    border-radius: 16px;
+}
+
+.accordion-item {
+    background: var(--blanc);
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.accordion-header {
+    width: 100%;
+    background-color: var(--orange);
+    color: #fff;
+    padding: 1rem 1.5rem;
+    text-align: left;
+    font-size: 1.2rem;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.accordion-header:hover {
+    background-color: #e68600;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 1.5rem;
+    background-color: #fff;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+}
+
+.accordion-content p {
+    margin: 1rem 0;
+    line-height: 1.6;
+    color: var(--texte);
+}
+
+/* Classe active (affichée) */
+.accordion-item.active .accordion-content {
+    max-height: 500px;
+    padding: 1rem 1.5rem;
+}
+
+/* Bloc du mot du fondateur version pro */
+.mot-fondateur {
+    background: linear-gradient(145deg, #fffdf8, #fff4e6);
+    padding: 4rem 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+.mot-fondateur h2 {
+    margin-top: 4rem; /* Ajustable : 5rem ou + si besoin de plus d’espace */
+    text-align: center;
+    font-size: 2rem;
+    color: var(--orange);
+    font-weight: 600;
+    position: relative;
+}
+
+/* Ligne décorative sous le titre */
+.mot-fondateur h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: var(--orange); /* Adaptable selon le thème */
+    margin: 1rem auto 0;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(255, 165, 0, 0.3);
+}
+
+/* Conteneur principal */
+.fondateur {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+    text-align: center;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+/* Image du fondateur */
+.fondateur img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--orange);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: all 0.4s ease-in-out;
+    filter: brightness(1.05) contrast(1.1);
+}
+
+.fondateur img:hover {
+    transform: scale(1.08) rotate(1deg);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2);
+}
+
+/* Nom du fondateur */
+.fondateur h3 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--orange);
+    margin-bottom: 0.4rem;
+}
+
+/* Texte principal */
+.fondateur p {
+    font-size: 1.1rem;
+    color: var(--texte);
+    line-height: 1.8;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.fondateur p em {
+    display: block;
+    margin-bottom: 1rem;
+    font-style: italic;
+    color: #888;
+}
+
+/* Bloc texte */
+.texte-fondateur {
+    max-width: 720px;
+    text-align: center;
+}
+
+.texte-fondateur h3 {
+    font-size: 1.8rem;
+    color: var(--orange);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.texte-fondateur .fonction {
+    font-size: 1rem;
+    color: #888;
+    margin-bottom: 1.5rem;
+}
+
+/* Citation */
+.texte-fondateur blockquote {
+    font-size: 1.1rem;
+    color: var(--texte);
+    line-height: 1.8;
+    background-color: #fff;
+    padding: 1.8rem 2.2rem;
+    border-left: 5px solid var(--orange);
+    border-radius: 10px;
+    font-style: italic;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+    transition: background-color 0.3s ease;
+}
+
+.texte-fondateur blockquote:hover {
+    background-color: #fffef9;
+}
+
+
+/* Bloc domaines */
+/* Bloc domaines */
+/* Section des domaines d'activité */
+.domaines {
+    padding: 4rem 1rem;
+    background-color: #f8f8f8; /* Fond léger pour la section */
+}
+
+.domaines h2 {
+    font-size: 2rem;
+    text-align: center;
+    font-weight: 600;
+    color: var(--orange); /* Couleur orange pour mettre en avant le titre */
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+/* Ligne décorative sous le titre */
+.domaines h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--orange);
+    margin: 0.8rem auto 0;
+    border-radius: 2px;
+}
+
+/* Liste des domaines */
+.domaines-liste {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    justify-items: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+/* Style pour chaque domaine */
+.domaine {
+    background-color: var(--blanc);
+    padding: 2.5rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 300px;
+    height: 100%;
+}
+
+/* Effet au survol du domaine */
+.domaine:hover {
+    transform: scale(1.05); /* Agrandissement au survol */
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15); /* Ombre accentuée */
+    background-color: #eafaf1; /* Fond léger au survol */
+}
+
+/* Image des domaines */
+.domaine img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 1rem;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+/* Effet de zoom sur l'image au survol */
+.domaine:hover img {
+    transform: scale(1.1);
+}
+
+/* Titre du domaine */
+.domaine h4 {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--orange);
+    margin-bottom: 1rem;
+    transition: color 0.3s ease;
+}
+
+/* Effet sur le titre au survol */
+.domaine:hover h4 {
+    color: #4caf50; /* Couleur verte au survol */
+}
+
+/* Description du domaine */
+.domaine p {
+    font-size: 1rem;
+    color: var(--texte);
+    line-height: 1.6;
+    margin-top: 0.5rem;
+    text-align: justify;
+}
+
+/* Responsive pour les petits écrans */
+@media (max-width: 768px) {
+    .domaines h2 {
+        font-size: 1.6rem;
+    }
+
+    .domaines-liste {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .domaine {
+        padding: 2rem;
+    }
+}
+
+/* Conteneur des statistiques */
+/* Conteneur global des statistiques */
+.stats {
+    padding: 4rem 2rem;
+}
+
+/* Titre des statistiques */
+.stats h2 {
+    margin-top: 4rem;
+    text-align: center;
+    font-size: 2rem;
+    color: #222;
+    font-weight: 600;
+    position: relative;
+}
+
+/* Ligne décorative sous le titre */
+.stats h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--vert); /* Ou var(--orange) */
+    margin: 0.8rem auto 0;
+    border-radius: 2px;
+}
+
+/* Conteneur des cartes de stats */
+.stats-liste {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Style des blocs de stats */
+.stat {
+    background: linear-gradient(to bottom right, var(--blanc), #fdf8f3);
+    border: 2px solid var(--orange);
+    border-radius: 20px;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    flex: 1 1 220px;
+    max-width: 260px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Effet au survol des blocs */
+.stat:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+}
+
+/* Icône stylée */
+.stat i {
+    font-size: 3rem;
+    color: var(--vert);
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.stat:hover i {
+    transform: scale(1.2);
+}
+
+/* Nombre */
+.stat h3 {
+    font-size: 2.2rem;
+    color: var(--vert);
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+/* Libellé */
+.stat p {
+    font-size: 1.05rem;
+    color: var(--orange);
+    font-weight: 500;
+}
+
+/* Effet d'avant-plan décoratif */
+.stat::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, var(--orange) 0%, transparent 70%);
+    opacity: 0.05;
+    transform: rotate(45deg);
+}
+
+/* Sur grands écrans : 3 colonnes */
+@media (min-width: 1200px) {
+    .stats-liste {
+        justify-content: space-between;
+    }
+
+    .stat {
+        flex: 0 1 calc(33.333% - 1.5rem);
+        max-width: none;
+    }
+}
+
+/* Moyens écrans */
+@media (max-width: 768px) {
+    .stat {
+        flex: 1 1 45%;
+    }
+}
+
+/* Petits écrans */
+@media (max-width: 480px) {
+    .stat {
+        flex: 1 1 100%;
+    }
+}
+
+
+
+/* Bloc équipe */
+.equipe .membres {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+    align-items: center;
+    justify-items: center;
+}
+
+.equipe h2 {
+    margin-top: 4rem;
+    text-align: center;
+    font-size: 2rem;
+    color: #222;
+    font-weight: 600;
+    position: relative;
+}
+
+/* Ligne décorative sous le titre */
+.equipe h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--orange); /* Ou vert selon le thème */
+    margin: 0.8rem auto 0;
+    border-radius: 2px;
+}
+
+/* Cartes des membres */
+.membre {
+    background-color: var(--blanc);
+    padding: 2.5rem;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.membre:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    background-color: #e9f5e1; /* Vert pâle au survol */
+}
+
+/* Image du membre */
+.membre img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.membre:hover img {
+    transform: scale(1.1); /* Zoom sur l'image */
+}
+
+/* Titre du membre */
+.membre h3 {
+    font-size: 1.5rem;
+    color: var(--orange);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+/* Description du membre */
+.membre p {
+    font-size: 1rem;
+    color: var(--texte);
+    line-height: 1.6;
+    margin-top: 0.5rem;
+}
+
+/* Ajout d'une bordure colorée autour de l'image */
+.membre::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 5px solid var(--orange); /* Bordure colorée autour de l'image */
+    border-radius: 50%;
+    z-index: -1;
+    transition: transform 0.3s ease;
+}
+
+.membre:hover::before {
+    transform: scale(1.2); /* Agrandissement de la bordure au survol */
+}
+
+/* Effet de survol vert sur toute la carte membre */
+.membre:hover {
+    background-color: #e0f7e0; /* Vert clair */
+    border: 1px solid #4caf50; /* Bordure verte au survol */
+}
+
+/* Responsive pour les petits écrans */
+@media (max-width: 768px) {
+    .membre img {
+        width: 100px;
+        height: 100px;
+    }
+    .membre h3 {
+        font-size: 1.3rem;
+    }
+    .membre p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Responsive Design pour le fondateur */
+@media (max-width: 768px) {
+    .fondateur {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    section {
+        padding: 2rem 1rem;
+    }
+}
+
+
+
+
+.a-propos-container {
+  padding: 40px 20px;
+  background-image: url('../IMG/35276DEE-2721-48FB-A051-7A7F1E6F931C.PNG'); /* 💡 Chemin à ajuster */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+  z-index: 1;
+}
+
+.a-propos-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(150, 212, 34, 0.9); /* voile blanc */
+  z-index: -1;
+}
+

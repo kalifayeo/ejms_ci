@@ -1,0 +1,204 @@
+.ncs-contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1000px;
+  margin: 180px auto 120px;
+  padding: 50px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 25px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.15);
+  color: #fff;
+  gap: 50px;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.ncs-contact-left,
+.ncs-contact-right {
+  flex: 1 1 300px;
+  animation: slideUp 1s ease forwards;
+}
+
+.ncs-contact-logo {
+  display: block;
+  margin: 0 auto 30px auto; /* centre horizontalement + espace bas */
+  width: 160px;
+  height: auto;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2)); /* effet de relief */
+  transition: transform 0.4s ease, filter 0.4s ease;
+  animation: zoomIn 1s ease forwards;
+}
+
+.ncs-contact-logo:hover {
+  transform: scale(1.08);
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.25));
+}
+
+
+.ncs-contact-title {
+  font-size: 2.4rem;
+  margin-bottom: 20px;
+  background: linear-gradient(to right, #f57c00, #e65100);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  animation: fadeInLeft 1s ease forwards;
+}
+
+.ncs-contact-left p {
+  background-color: #ffffff;
+  color: #333;
+  padding: 12px 18px;
+  border-left: 6px solid #f57c00;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  animation: fadeInRight 0.8s ease forwards;
+}
+
+.ncs-contact-form-title {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  background: linear-gradient(to right, #f57c00, #e65100);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  animation: fadeInLeft 1s ease forwards;
+}
+
+.ncs-input-group {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  animation: fadeInUp 1s ease forwards;
+}
+
+.ncs-input-group:nth-child(2) { animation-delay: 0.1s; }
+.ncs-input-group:nth-child(3) { animation-delay: 0.2s; }
+.ncs-input-group:nth-child(4) { animation-delay: 0.3s; }
+
+.ncs-input-group i {
+  color: #f57c00;
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+.ncs-input-group input,
+.ncs-input-group textarea {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: transparent;
+  color: #333;
+}
+
+.ncs-contact-btn {
+  background-color: #f57c00;
+  color: white;
+  padding: 14px 28px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 1s ease forwards;
+}
+
+.ncs-contact-btn:hover {
+  background-color: #e65100;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.ncs-success {
+  display: none;
+  margin-top: 15px;
+  color: #28a745;
+  font-weight: 600;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Animations améliorées */
+@keyframes zoomIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInLeft {
+  0% {
+    transform: translateX(-30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInRight {
+  0% {
+    transform: translateX(30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ncs-contact-container {
+    padding: 25px;
+    margin: 100px 20px;
+  }
+
+  .ncs-contact-title {
+    font-size: 1.8rem;
+  }
+
+  .ncs-contact-form-title {
+    font-size: 1.5rem;
+  }
+
+  .ncs-contact-btn {
+    width: 100%;
+    padding: 12px;
+  }
+}

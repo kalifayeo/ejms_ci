@@ -1,0 +1,185 @@
+:root {
+    --footer-green: #079212; /* Vert personnalisé */
+    --footer-orange: #ffa500; /* Orange navbar */
+    --footer-white: #ffffff;
+    --footer-light: #e0e0e0;
+}
+
+/* ==============================
+   FOOTER PRINCIPAL
+============================== */
+
+
+.site-footer {
+    background-color: var(--footer-green);
+    color: var(--footer-white);
+    font-size: 14px; /* Taille de texte réduite */
+    padding: 2.5rem 1.5rem;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: auto; /* Assure que le footer reste en bas */
+    transition: background-color 0.3s ease-in-out;
+}
+
+.site-footer:hover {
+    background-color: rgba(7, 146, 18, 0.9);
+}
+
+/* Titres */
+.site-footer h5,
+.site-footer h6 {
+    color: var(--footer-orange);
+    font-weight: bold;
+    font-size: 1rem; /* Taille de texte réduite */
+    letter-spacing: 0.5px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.site-footer h5:hover,
+.site-footer h6:hover {
+    transform: scale(1.05);
+    color: var(--footer-white);
+}
+
+/* Liens */
+.site-footer a {
+    color: var(--footer-white);
+    text-decoration: none;
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+}
+
+.site-footer a:hover {
+    color: var(--footer-orange);
+    background-color: rgba(255, 149, 10, 0.86); /* Fond orange léger */
+    transform: translateX(5px); /* Translation au survol */
+}
+
+/* Bouton "S'inscrire" */
+.site-footer .btn-success {
+    background-color: var(--footer-orange);
+    border: none;
+    color: var(--footer-white);
+    padding: 8px 16px; /* Ajustement du padding */
+    font-size: 14px; /* Taille de texte réduite */
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.site-footer .btn-success:hover {
+    background-color: var(--footer-white);
+    color: var(--footer-green);
+    transform: scale(1.1); /* Effet de zoom au survol */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Ombre légère */
+}
+
+/* Champ de formulaire */
+.site-footer input.form-control {
+    border: 1px solid var(--footer-light);
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 8px 12px; /* Ajustement du padding */
+    font-size: 14px; /* Taille de texte réduite */
+    border-radius: 5px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.site-footer input.form-control:focus {
+    border-color: var(--footer-orange);
+    box-shadow: 0 0 5px rgba(255, 103, 2, 0.91);
+}
+
+/* Icônes sociales */
+.site-footer .fs-5 {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.site-footer .fs-5:hover {
+    transform: scale(1.2);
+    color: var(--footer-orange);
+}
+
+/* Ligne séparatrice */
+.site-footer hr {
+    border-color: var(--footer-light);
+    margin-top: 1rem;
+}
+
+/* Texte secondaire */
+.site-footer .text-muted {
+    color: #cccccc !important;
+}
+
+/* Liens en gras (ex: langues ou mentions) */
+.site-footer .fw-bold {
+    color: var(--footer-orange) !important;
+}
+
+ Fixer le footer en bas de la page 
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+}
+
+/* ==============================
+   STYLES DU FORMULAIRE DE NEWSLETTER
+============================== */
+.newsletter-form {
+    max-width: 350px; /* Réduction de la largeur du formulaire */
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 1.5rem; /* Ajustement du padding */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.newsletter-form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.newsletter-form input.form-control {
+    border-radius: 5px;
+    border: 1px solid var(--footer-light);
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 10px 12px; /* Ajustement du padding */
+    font-size: 14px; /* Taille de texte réduite */
+    margin-bottom: 12px; /* Espacement réduit */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.newsletter-form input.form-control:focus {
+    border-color: var(--footer-orange);
+    box-shadow: 0 0 5px rgba(180, 154, 36, 0.99);
+}
+
+.newsletter-form button {
+    background-color: var(--footer-orange);
+    border: none;
+    color: var(--footer-white);
+    padding: 10px 12px; /* Ajustement du padding */
+    font-size: 14px; /* Taille de texte réduite */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.newsletter-form button:hover {
+    background-color: var(--footer-white);
+    color: var(--footer-green);
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}

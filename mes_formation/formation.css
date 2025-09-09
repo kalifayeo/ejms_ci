@@ -1,0 +1,105 @@
+/* Section principale */
+#formation-section {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin-top: 100px; /* ✅ Ajuste la hauteur selon ton header */
+}
+
+/* Titre principal */
+#formation-section .formation-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #f57c00;
+}
+
+/* Message lorsqu’il n’y a pas de formation */
+#formation-section .no-formation {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #999;
+}
+
+/* Carte de formation */
+#formation-section .formation-card {
+    background: white;
+    border-left: 5px solid #f57c00;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+    padding: 20px 25px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#formation-section .formation-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre de la formation */
+#formation-section .formation-card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #f57c00;
+    margin-bottom: 10px;
+}
+
+/* Détails */
+#formation-section .formation-card-details p {
+    margin: 8px 0;
+    font-size: 1rem;
+}
+
+/* Formation active/inactive */
+#formation-section .formation-active {
+    color: #388e3c;
+    font-weight: bold;
+}
+
+#formation-section .formation-inactive {
+    color: #c62828;
+    font-weight: bold;
+}
+
+/* Lien vers les détails */
+#formation-section .formation-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #388e3c;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+#formation-section .formation-link:hover {
+    background-color: #2e7d32;
+}
+
+/* Bloc d’introduction */
+#formation-section .formation-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#formation-section .formation-banner {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+}
+
+#formation-section .formation-message {
+    font-size: 1.2rem;
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+    font-style: italic;
+}
+

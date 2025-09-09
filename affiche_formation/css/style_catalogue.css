@@ -1,0 +1,244 @@
+/* === Reset & Base === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* === Introduction du catalogue avec image de fond === */
+.catalogue-intro {
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 16px;
+    margin-bottom: 50px;
+    margin-top: 7%;
+    background-image: url('../IMG/bg-catalogue.jpg'); /* Ajoutez ici une belle image de fond */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.6); /* voile sombre pour lisibilité */
+}
+
+.catalogue-intro img {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+    margin: 30px auto 20px;
+    object-fit: cover;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.catalogue-intro h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.catalogue-intro p {
+    font-size: 1.3rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* === Titre secondaire === */
+h2.catalogue-subtitle {
+    text-align: center;
+    color: #2e7d32;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* === Bloc de formation === */
+.catalogue-formation {
+    background-color: #ffffff;
+    border-left: 6px solid #4CAF50;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 1000px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.catalogue-formation:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.catalogue-formation-title {
+    font-size: 1.8rem;
+    color: #2e7d32;
+    font-weight: 700;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #4CAF50;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+.catalogue-formation p {
+    font-size: 1rem;
+    color: #444;
+    margin: 12px 0;
+}
+
+/* === Formulaire === */
+.form-style label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #2e7d32;
+}
+.form-style input,
+.form-style select,
+.form-style textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-top: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+.form-style input:focus,
+.form-style select:focus,
+.form-style textarea:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+/* === Bouton inscription === */
+.catalogue-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 24px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.catalogue-btn:hover {
+    background-color: #388E3C;
+}
+
+/* === Messages généraux === */
+p.catalogue-message {
+    color: #2e7d32;
+    background-color: #e8f5e9;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.catalogue-inactive {
+    color: #D32F2F;
+    font-weight: bold;
+    background-color: #ffebee;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.catalogue-active {
+    color: #2e7d32;
+    font-weight: bold;
+    background-color: #e8f5e9;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* === Responsive === */
+@media screen and (max-width: 768px) {
+    .catalogue-intro h1 {
+        font-size: 2rem;
+    }
+    .catalogue-intro p {
+        font-size: 1.1rem;
+    }
+    .catalogue-formation {
+        padding: 20px;
+        margin: 20px;
+    }
+    .catalogue-btn {
+        width: 100%;
+    }
+}
+
+
+
+.catalogue-search {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    display: block;
+    padding: 14px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: box-shadow 0.3s ease;
+}
+.catalogue-search:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.5);
+}
+
+/* Bloc individuel pour chaque session */
+.catalogue-block {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    max-width: 900px;
+}
+
+.catalogue-session-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #2e7d32;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 5px;
+}
+
+.print-btn-container {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.print-btn {
+    background-color: #f57c00;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.print-btn:hover {
+    background-color: #e65100;
+}

@@ -1,0 +1,256 @@
+/* === NAVBAR CUSTOM STYLE === */
+.navbar {
+  background-color: #079212 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.5s ease;
+  padding: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  overflow: visible;
+}
+
+/* Logo */
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+  font-size: 1.5rem;
+  margin-right: 10px;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+  color: #ffa500 !important;
+}
+
+/* Liens de navigation */
+.navbar-nav {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+  overflow: visible;
+}
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: white !important;
+  margin-right: 6px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ffa500;
+  transition: width 0.4s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffa500 !important;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Dropdown wrapper */
+.dropdown {
+  position: relative;
+  overflow: visible;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 250px;
+  background-color: #ffffff;
+  border: none;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  animation: fadeInDown 0.3s ease-in-out;
+  border-radius: 0;
+  display: none;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-out, opacity 0.5s ease-out;
+  z-index: 9999;
+  opacity: 0;
+}
+
+/* Affichage du dropdown */
+.dropdown:hover .dropdown-menu {
+  display: block;
+  max-height: 400px;
+  opacity: 1;
+}
+
+/* Contenu centré à l'intérieur */
+.dropdown-menu .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Items dans le dropdown */
+.dropdown-menu .dropdown-item {
+  color: #079212;
+  font-weight: 500;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+  flex: 1 1 200px;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #ffa500;
+  color: white;
+  padding-left: 25px;
+}
+
+/* Navbar-toggler */
+.navbar-toggler {
+  border-color: #ffa500;
+  display: block;  /* Modifié de 'none' à 'block' */
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='orange' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Animation dropdown */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Responsive Design === */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 1px 0; /* Taille réduite du cadre pour petits écrans */
+    align-items: flex-start;
+  }
+
+  .navbar-brand {
+    font-size: 1.8rem;
+    margin: 0 0 1px 1px; /* Rapproche le logo de la gauche */
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+    width: 100%;
+  }
+
+  .navbar-nav .nav-link {
+    font-size: 1rem;
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+
+  .dropdown-menu {
+    position: static;
+    width: 100%;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out, opacity 0.5s ease-out;
+    box-shadow: none;
+  }
+
+  .dropdown-menu.show {
+    max-height: 500px;
+    opacity: 1;
+  }
+
+  .dropdown-menu .container {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0;
+  }
+
+  .dropdown-menu .dropdown-item {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  /* Affichage du bouton burger sur les petits écrans */
+  .navbar-toggler {
+    display: block; /* Assurez-vous que le bouton burger soit visible */
+  }
+}
+
+/* Style de base du bouton */
+.btn-login {
+  background-color: orange;
+  color: white;
+  border: 2px solid orange;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Petit écran (téléphones - <576px) */
+@media (max-width: 575.98px) {
+  .btn-login {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}
+
+/* Écran moyen (tablettes - ≥576px et <992px) */
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .btn-login {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+
+/* Grand écran (ordinateurs - ≥992px) */
+@media (min-width: 992px) {
+  .btn-login {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
+
+/* Effet au survol (pour tous les écrans) */
+.btn-login:hover {
+  background-color: white;
+  color: orange;
+  border-color: orange;
+}
